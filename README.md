@@ -1,1 +1,1 @@
-# vantara_retail_solutions
+# Vantara Retail Solutions
